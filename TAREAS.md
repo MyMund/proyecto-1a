@@ -1,10 +1,6 @@
 # Registro de tareas y asignaciones
 
 **Proyecto:** proyecto-1a  
-**Equipo:** ______________________________________________  
-**Repositorio:** __________________________________________
-
-> Completen los datos de responsable, usuario de GitHub y revisor cuando el equipo acuerde la distribución. El revisor debe ser una persona distinta del responsable. Registren el enlace del Pull Request cuando se cree.
 
 ## 1. Lista de tareas y dependencias
 
@@ -26,7 +22,3 @@
 | T14 | `docs/presentacion` | Preparar la presentación final y guardarla en `presentacion/`. Ensayar una exposición de doce minutos con participación de todos. | T12 | Abril Chávez Martínez | 260110462-beep | Israel Acosta Mundo | Integrada | https://github.com/MyMund/proyecto-1a/pull/38 |
 | T15 | `docs/portada-repo` | Completar `README.md` con resumen, integrantes y enlaces a los entregables y al registro de tareas. | T13, T14 | Abril Chávez Martínez | 260110462-beep | Israel Acosta Mundo | Integrada | https://github.com/MyMund/proyecto-1a/pull/39 |
 | T16 | `revision/final` | Revisar la entrega completa, corregir enlaces o documentación pendientes y registrar la revisión en `docs/revision-final.md`. | T15 | Gabriel Pérez Cruz | Gabo10-debug | Israel Acosta Mundo | En proceso | Por crear |
-
-## 2. Estados de las tareas
-
-Utilicen uno de estos estados: **Pendiente**, **En proceso**, **En revisión** o **Integrada**. Marquen una tarea como **Integrada** únicamente cuando su Pull Request se haya incorporado a `main`.
