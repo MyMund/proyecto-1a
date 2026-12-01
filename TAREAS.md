@@ -7,7 +7,7 @@
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable | Usuario de GitHub | Revisor | Estado | Enlace al PR |
 |---|---|---|---|---|---|---|---|---|
-| T01 | `organizacion/asignaciones` | Crear `TAREAS.md`, acordar responsables y revisores; incorporar esta guía en `docs/`. | — | Israel Acosta Mundo  | MyMund  | Israel Acosta Mundo  | Integrado | https://github.com/MyMund/proyecto-1a/pull/1  |
+| T01 | `organizacion/asignaciones` | Crear `TAREAS.md`, acordar responsables y revisores; incorporar esta guía en `docs/`. | — | Israel Acosta Mundo  | MyMund  | Israel Acosta Mundo  | Integrado | https://github.com/MyMund/proyecto-1a/pull/45  |
 | T02 | `estructura/base` | Crear la base de archivos, `.gitignore` e `index.html` mínimo. Definir los espacios de sus secciones. | T01 | Israel Acosta Mundo | MyMund |Israel Acosta Mundo  | Integrada | https://github.com/MyMund/proyecto-1a/pull/2  |
 | T03 | `web/planteamiento` | Completar título, objetivo y problemática en `index.html`. | T02 | Joan Ezer Mendoza Martínez | joanezer | Israel Acosta Mundo | Integrada | https://github.com/MyMund/proyecto-1a/pull/5 |
 | T04 | `web/metodologia` | Explicar el proceso de análisis, programación, pruebas y colaboración. | T03 | Janetzy Anali Martínez Omaña | 260110400-commits | Israel Acosta Mundo | Integrada | https://github.com/MyMund/proyecto-1a/pull/10 |
