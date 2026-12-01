@@ -1,7 +1,8 @@
 # Registro de tareas y asignaciones
-
 **Proyecto:** proyecto-1a  
-
+**Equipo:** 11   
+**URL del repositorio:** https://github.com/MyMund/proyecto-1a  
+**URL de la pagina del proyecto:** https://mymund.github.io/proyecto-1a/
 ## 1. Lista de tareas y dependencias
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable | Usuario de GitHub | Revisor | Estado | Enlace al PR |
