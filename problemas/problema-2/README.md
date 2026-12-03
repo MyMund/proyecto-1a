@@ -378,4 +378,4 @@ Estos ejemplos permiten comprobar el cálculo de los incrementos y la distancia,
 
 Consulta los casos de prueba realizados para verificar el funcionamiento del módulo geométrico:
 
-[Ver pruebas del problema 2](pruebas/pruebas-problema2.md)
+[Ver pruebas del problema 2](pruebas/casos-pruebas.md)
