@@ -274,4 +274,4 @@ El programa muestra estos resultados en la interfaz gráfica, indicando que se a
 
 Consulta los casos de prueba realizados para verificar el funcionamiento del módulo financiero-lógico:
 
-[Ver pruebas del problema 1](pruebas/prueba-problema1.md)
+[Ver pruebas del problema 1](pruebas/casos-prueba.md)
