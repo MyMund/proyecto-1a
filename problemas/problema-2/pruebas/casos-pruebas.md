@@ -20,4 +20,4 @@ Las coordenadas deben ser valores numéricos válidos y finitos. También se per
 ### Salidas
 El programa muestra la distancia entre los dos puntos, expresada en unidades (u), utilizando la fórmula de distancia euclidiana.
 Si se introducen datos no numéricos, incompletos o inválidos, el programa debe identificar el error correspondiente.
- ![Pruebas vectoriales](../../../Imagenes/pruebas/pruebas2.png)
+ ![Pruebas vectoriales](../../../Img/pruebas/pruebas2.png)
