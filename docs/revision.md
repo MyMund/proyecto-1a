@@ -1,32 +1,23 @@
-# Revisión final del proyecto
+## 3. Correcciones realizadas según las observaciones del docente
 
-## 1. Objetivo de la revisión
+Durante la revisión del proyecto, realizamos diversas correcciones tomando en cuenta las observaciones y recomendaciones del Dr. Francisco Javier Cuadros Romero, con el propósito de mejorar la organización, presentación y funcionamiento del proyecto.
 
-El objetivo de esta revisión es comprobar que todos los elementos del proyecto se encuentren completos, correctamente organizados y funcionando de acuerdo con los requisitos establecidos. Se revisaron las actividades, los archivos, la documentación, las pruebas y la presentación final.
+Entre las principales correcciones realizadas se encuentran:
 
-## 2. Revisión general
-
-Durante la revisión final se verificaron los siguientes aspectos:
-
-- **Organización del repositorio:** Se comprobó que las carpetas y archivos se encuentren organizados de acuerdo con la estructura establecida.
-- **Archivos Java:** Se revisaron las soluciones de ambos problemas, sus comentarios y su funcionamiento.
-- **Documentación:** Se verificaron los archivos README.md, sus explicaciones, ejemplos e instrucciones de ejecución.
-- **Pruebas manuales:** Se revisaron los diez casos de prueba correspondientes a cada problema y sus resultados.
-- **Página web:** Se comprobó la estructura, el contenido, los integrantes, los estilos y los enlaces de navegación.
-- **Presentación:** Se revisó que la presentación final contenga la información necesaria para explicar el desarrollo del proyecto.
-
-## 3. Correcciones y verificación
-
-Se revisaron los archivos y enlaces del repositorio para identificar posibles errores o elementos pendientes. También se verificó que la documentación corresponda con los programas desarrollados y que las evidencias de las pruebas estén disponibles.
-
-Las correcciones necesarias fueron consideradas para mantener la organización y consistencia de la entrega.
+- **Estructura de carpetas:** Se corrigió y reorganizó la estructura de las carpetas `img` y `resultados`, procurando mantener una distribución adecuada de los archivos.
+- **Carpeta de imágenes:** Se revisó la ubicación de las imágenes dentro de la carpeta `img` para mantenerlas correctamente organizadas.
+- **Direcciones de imágenes:** Se corrigieron y actualizaron las rutas utilizadas para mostrar las imágenes en la página web, asegurando que coincidieran con la ubicación y los nombres actuales de los archivos.
+- **Verificación de resultados:** Se comprobó que los archivos de la carpeta `resultados` estuvieran organizados correctamente y correspondieran con las evidencias del proyecto.
+- **Revisión general:** Se atendieron las observaciones del docente para mejorar la estructura del repositorio y evitar errores en la visualización y localización de los recursos.
 
 ## 4. Resultado de la revisión
 
-Después de realizar la revisión general, se considera que el proyecto cumple con la estructura y los requisitos establecidos para su entrega. Los programas, la documentación, las pruebas y la página web integran los elementos solicitados durante el desarrollo del proyecto.
+Después de realizar las correcciones indicadas y verificar los elementos del proyecto, se consiguió mejorar la organización de los archivos, corregir las rutas de las imágenes y mantener una estructura más clara y consistente en el repositorio.
+
+Se considera que el proyecto cumple con la estructura y los requisitos establecidos para su entrega.
 
 ## 5. Conclusión
 
-La revisión final permitió comprobar la integración de todas las actividades realizadas por el equipo. Se verificó que los entregables estén organizados y que exista correspondencia entre los programas, sus pruebas y la documentación.
+La revisión final permitió identificar y corregir detalles importantes del proyecto a partir de las observaciones del Dr. Francisco Javier Cuadros Romero. Como equipo, realizamos ajustes en la estructura de carpetas, la organización de imágenes y sus respectivas direcciones, mejorando la presentación y consistencia de nuestro trabajo.
 
-Con esto, se considera concluida la revisión del proyecto y se encuentra preparada la entrega final.
+Con estas modificaciones, concluimos la revisión y dejamos preparado el proyecto para su entrega final.
